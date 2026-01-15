@@ -1,0 +1,95 @@
+/* buttons.css
+
+- Custom button variants beyond Bootstrap
+- Project-specific button states
+
+*/
+
+.btn-primary-custom:hover {
+    background-color: var(--accent-color-2);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(65, 24, 202, 0.25);
+}
+
+/* Botón principal */
+.btn-primary {
+    background: var(--primary-color-1);
+    color: var(--light-color);
+    border: none;
+    padding: 0.7rem 1.8rem;
+    border-radius: 30px; /* Aumentados para un look más moderno */
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(65, 24, 202, 0.2);
+}
+
+.btn-primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(65, 24, 202, 0.3);
+}
+
+/* Botón secundario - turquesa */
+.btn-success {
+    background-color: var(--secondary-color-1);
+    border: none;
+    color: var(--dark-color);
+    font-weight: 600;
+    border-radius: 30px;
+    transition: all 0.3s ease;
+}
+
+.btn-success:hover {
+    background-color: #98e00a; /* Versión ligeramente más clara */
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(169, 248, 24, 0.8);
+}
+
+.btn-close:focus {
+    box-shadow: none;
+}
+
+/* Botón base para acciones principales - Estilo común para job-link y ai-tool */
+.btn-action-primary {
+    background: var(--primary-color-1);
+    color: white;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    border-radius: 30px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    font-size: 0.95rem;
+    box-shadow: 0 4px 12px rgba(6, 36, 174, 0.2);
+    cursor: pointer;
+}
+
+.btn-action-primary:hover {
+    background: var(--primary-color-2);
+    color: white;
+    text-decoration: none;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(6, 36, 174, 0.3);
+}
+
+.btn-action-primary i {
+    transition: transform 0.3s ease;
+}
+
+.btn-action-primary:hover i {
+    transform: translateX(3px);
+}
+
+/* Custom Button */
+/* .btn-primary-custom {
+    background-color: var(--primary-color-1);
+    color: var(--light-color);
+    border: none;
+    padding: 0.6rem 1.5rem;
+    border-radius: 20px;
+    transition: all 0.3s ease;
+} */

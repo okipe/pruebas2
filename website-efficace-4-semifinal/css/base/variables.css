@@ -1,0 +1,29 @@
+/* variables.css
+
+- Custom CSS variables that extend Bootstrap's system
+- Project-specific colors not in Bootstrap's palette
+- Custom spacing or breakpoint values
+*/
+
+:root {
+    /* Colores principales */
+    --primary-color-1: #0624ae;
+    --primary-color-2: #061d83; /* Azul profundo */
+    --secondary-color-1: #19c223; /* Verde brillante */
+    --secondary-color-2: #0d8d14; /* Verde más oscuro para contraste */
+
+    /* Colores con transparencia */
+    --primary-color-1-alpha1: rgba(6, 36, 174, 0.7);
+    --primary-color-1-alpha2: rgba(6, 36, 174, 0.4);
+
+    /* Acentos */
+    --accent-color-1: #25d366; /* Verde WhatsApp - botones interactivos */
+    --accent-color-2: #17a5a5; /* Verde-azulado suave - hover o gradientes */
+    --accent-color-3: #ffa11c; /* Naranja cálido para llamados urgentes */
+
+    /* Neutrales */
+    --dark-color: #1c1f2b; /* Azul grisáceo oscuro para texto y fondo */
+    --text-color: #121212; /* Negro suave para texto principal */
+    --light-color: #ffffff; /* Blanco puro */
+    --light-purple: #f1f9f1; /* Verde claro muy suave para fondos */
+}

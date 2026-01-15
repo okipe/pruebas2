@@ -1,0 +1,34 @@
+/* typography.css
+
+- Font family overrides
+- Custom text sizes beyond Bootstrap
+- Brand-specific heading styles
+*/
+@import url("https://fonts.googleapis.com/css2?family=League+Spartan:wght@400;700&family=Poppins:wght@300;400;500;600&display=swap");
+
+:root {
+    /* Tipografía - mantenemos Poppins */
+    --paragraph-size: 1.25rem;
+    --heading-size: 2rem;
+    --chat-size: 0.8rem;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    /*padding-top: 96px; Height of navbar */
+    /* padding-top: calc(
+      56px + min(40px, max(48px, auto))
+  ); navbar + notification */
+}
+
+h1,
+h2,
+h3,
+.hero-text {
+    font-family: "League Spartan", sans-serif;
+}
+
+p {
+    font-size: var(--paragraph-size);
+    line-height: 1.6;
+}

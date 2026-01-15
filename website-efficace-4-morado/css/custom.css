@@ -1,0 +1,17 @@
+@import "./base/variables.css";
+@import "./base/tipography.css";
+@import "./components/buttons.css";
+@import "./components/cards.css";
+@import "./components/form.css";
+@import "./components/titles.css";
+@import "./components/whatsapp-widget.css";
+@import "./layout/header.css";
+@import "./layout/sections.css";
+@import "./layout/footer.css";
+/* @import "./pages/contenido-inspiración.css"; */
+/* @import "./pages/galeria-cv.css"; */
+/* @import "./pages/guias-rapidas.css"; */
+/* @import "./pages/index.css"; */
+/* @import "./pages/portal-empleo.css"; */
+/* @import "./pages/recursos-ia.css"; */
+/* @import "./pages/ruta-empleable.css"; */
